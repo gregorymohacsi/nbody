@@ -1,0 +1,12 @@
+*.o
+*.exe
+*.dll
+*.zip
+
+deps/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
